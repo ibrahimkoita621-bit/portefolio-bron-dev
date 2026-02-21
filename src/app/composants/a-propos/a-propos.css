@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: linear-gradient(135deg, #2d7a7a 0%, #2c3e7e 100%);
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.entête h1 {
+  color: #2c3e50;
+  font-size: 3.8rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid #3498db;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
+  transition: 0.5s ease;
+}
+.entête h1:hover {
+  transform: scale(1.05);
+}
+
+.entête p {
+  font-size: 2.25rem;
+  color: #fff;
+  margin-bottom: 2rem;
+  font-weight: 800;
+}
+
+.paragraphe-one {
+  font-size: 1.125rem;
+  color: #fff;
+  background: hwb(0 6% 91% / 0.226);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border-left: 4px solid #2563eb;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+  transition: 1.2s ease;
+}
+
+.paragraphe-one:hover {
+  transform: translateY(-20px);
+}
+
+.figure {
+  margin: 2rem 0;
+  text-align: center;
+  position: relative;
+}
+
+.figure img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #2563eb;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+  transition: 0.3s ease;
+}
+
+.figure img:hover {
+  transform: scale(1.05);
+}
+
+figcaption {
+  background: linear-gradient(135deg, #2d7a7a 0%, #2c3e7e 100%);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-bottom: 1rem;
+  transition: 0.3s ease;
+}
+
+figcaption:hover {
+  transform: scale(1.05);
+}
+
+figure span {
+  background: linear-gradient(135deg, #2d7a7a 0%, #2c3e7e 100%);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  display: inline-block;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  transition: 0.5s ease;
+}
+
+figure span:hover{
+   transform: translateY(-7px) ;
+}
+
+h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+ul {
+  list-style: none;   
+  display: grid;
+  gap: 1rem;
+}
+
+li{
+    background-color:  #3498db;
+    padding: 1rem 1.5rem;
+    border-radius: 0.75rem;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+
+li:hover {
+  transform: translateY(-2px);
+    background-color:  #fff;
+    color:  #3498db;
+}

@@ -1,0 +1,220 @@
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+body{
+  font-family: serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: linear-gradient(135deg, #2d7a7a 0%, #2c3e7e 100%);
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+h1{
+    color: #2c3e50;
+    font-size: 2.8rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #3498db;
+    text-shadow: 1px 1px 2px rgba(0,0,0,1);
+    transition: 0.5s ease;
+}
+
+h1:hover{
+    transform: scale(1.05);
+}
+
+h2{
+    color: #fff;
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-weight: 1000;
+    padding: 0 1rem;
+}
+
+h3{
+    color: #fff;
+    font-size: 1.5rem;
+    margin: 2rem 0 1rem 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #3498db;
+    position: relative;
+}
+/* 
+h3::after{
+    content: '';
+    position: relative;
+    left: 0;
+    bottom: -2px;
+    width: 60px;
+    height: 2px;
+    background: #3498db;
+} */
+
+p{
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+    color: #fff;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+a{
+    color: #fff;
+    background-color: #3498db;
+    text-decoration: none;
+    font-weight: 100;
+    transition: all 0.5 ease;
+    padding: 2px 4px;
+    border-radius: 7px;
+}
+
+a:hover{
+    color: #3498db;;
+    background-color: #fff;
+    text-decoration: underline;
+}
+
+.profil{
+    background: hwb(0 6% 91% / 0.226);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin: 2rem 0;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    transition:  0.3 ease;
+}
+
+.profil:hover{
+ transform: translateY(-10px);
+}
+
+.profil img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ecf0f1;
+    display: block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.5 ease;
+}
+
+.profil img:hover{
+    transform: scale(1.05);
+}
+
+.technologies{
+    background:hwb(0 6% 91% / 0.226);
+    padding: 1.8rem;
+    border-radius: 12px;
+    margin: 2rem 0;
+     box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+     border: 1px solid  #e0e0e0 ;
+}
+
+ul{
+    list-style-type: none;
+    padding-left: 1rem;
+}
+
+li{
+    padding: 0.8rem 0;
+    border-bottom: 1px dashed #ecf0f1;
+    font-size: 1.1rem;
+    color: #fff;
+    position: relative;
+    padding-left: 1.8rem;
+}
+
+
+li:last-child {
+    border-bottom: none;
+}
+
+ul a {
+    font-weight: 500px;
+}
+
+@media(max-width: 768px) {
+    body{
+        padding: 15px;
+    }
+
+    h1{
+        font-size: 2.2rem;
+    }
+
+    h2{
+        font-size: 1.5rem;
+    }
+
+    h3{
+        font-size: 1.3rem;
+    }
+
+    .profil,.technologies{
+        padding: 1.5rem;
+        margin: 1.5rem 0;
+    }
+
+    .profil img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+
+@media(max-width){
+    h1{
+        font-size: 1.rem;
+    }
+
+    h2{
+        font-size: 1.3rem;
+    }
+
+    p,li{
+        font-size: 1rem;
+    }
+
+    .profil img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+
+
+
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profil, 
+.technologies, 
+div:not(.profil) {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.technologies:hover, 
+div:not(.profil):hover {
+    box-shadow: 0 6px 25px hsla(66, 96%, 44%, 0.934);
+    transition: box-shadow 0.3s ease;
+}

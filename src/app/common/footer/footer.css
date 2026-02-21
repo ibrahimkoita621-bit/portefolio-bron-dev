@@ -1,0 +1,138 @@
+footer{
+  background-color: hsla(0, 9%, 2%, 0.776);
+  color: #ffffff;
+  padding: 0.23rem 0;
+  font-family: serif;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.footer-content{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+
+.footer-tagline{
+  font-size: 1.2rem;
+  font-weight: 1000;
+  color: hwb(0 94% 3%);
+  margin: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #333;
+  max-width: 1200px;
+}
+
+.footer-social{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.social-title{
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0;
+  color: #ffffff;
+}
+
+.social-links{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.social-links a{
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  background-color: #333;
+  transition: all 0.5s ease;
+  font-size: 0.9rem;
+}
+
+.social-links a:hover{
+  background-color: #444;
+  transform: translateY(7px);
+  box-shadow: 0 4px 8Px rgba(0, 0, 0, 0.2);
+}
+
+.social-links a:nth-child(1){
+  background-color: #333;
+}
+
+
+.social-links a:nth-child(2){
+  background-color: #db4437;
+}
+
+.social-links a:nth-child(3){
+  background-color: #25D366;
+}
+
+.social-links a:nth-child(4){
+  background-color: #1877F2;
+}
+
+
+.social-links a:nth-child(5){
+  background-color: #FF0000;
+}
+
+.footer-bottom{
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding: 1.5rem 1rem 0;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+.copyright{
+  color: hsl(0, 39%, 95%);
+  font-size: 0.9rem;
+
+}
+
+@media (max-width: 768px) {
+  .footer-content{
+    gap: 1.5rem;
+  }
+
+  .social-links {
+    gap: 0.5rem;
+  }
+
+  .social-links a{
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+  
+}
+
+@media(max-width:480px){
+  footer{
+    padding: 1.5rem 0;
+  }
+
+  .footer-tagline{
+    font-size: 1rem;
+  }
+
+  .social-links{
+    flex-direction: column;
+    width: 200px;
+  }
+
+  .social-links a {
+    width: 100%;
+    text-align: center;
+  }
+}
